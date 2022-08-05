@@ -1,4 +1,4 @@
-This work has additional actions and filters for custom modules.
+This fork has additional actions and filters for custom modules.
 
 ### **Custom handling of whether to set fetched emails as seen on mail server:**
 `app/Console/Commands/FetchEmails.php:1138`
